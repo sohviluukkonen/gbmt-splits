@@ -28,7 +28,7 @@ dependencies = [
     "rdkit",
     "numpy",
     "tqdm",
-    "pulp"
+    "pulp<3.4"
 ]
 
 [tool.setuptools_scm]
